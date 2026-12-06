@@ -1,9 +1,3 @@
-.DS_Store
-node_modules
-public
-.obsidian
-.quartz-cache
-
 content/**
 !content/
 !content/index.md
@@ -30,3 +24,9 @@ content/**
 !content/12a/ba/**
 !content/12a/compsec/
 !content/12a/compsec/**
+
+.DS_Store
+node_modules
+public
+.obsidian
+.quartz-cache
